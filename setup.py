@@ -35,7 +35,7 @@ optionmenu = ctk.CTkOptionMenu(app, values=["Video", "Steam Game"], command=optM
 lbl = ctk.CTkLabel(app, text="Input Steam ID:")
 entry = ctk.CTkEntry(app)
 filePicker = ctk.CTkButton(app, text="Select File", command=pickFile)
-instructions = ctk.CTkLabel(app, text="You can find a game's id by looking for the numbers before the game's name in the store page.")
+instructions = ctk.CTkLabel(app, text="A game's id can be found before the game's name in the store page URL.")
 
 optionmenu.pack()
 
